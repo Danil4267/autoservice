@@ -1,0 +1,55 @@
+
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Панель администратора</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <header>
+        <div class="container">
+            <h2>АвтоСервис</h2>
+
+            <nav>
+                <a href="index.html">На главную</a>
+                <a href="booking.html">Запись на обслуживание</a>
+            </nav>
+        </div>
+    </header>
+
+    <main class="admin-container">
+        <h2>Заявки клиентов</h2>
+
+        <table class="admin-table">
+            <thead>
+                <tr>
+                    <th>№</th>
+                    <th>Имя</th>
+                    <th>Телефон</th>
+                    <th>Автомобиль</th>
+                    <th>Услуга</th>
+                    <th>Дата</th>
+                    <th>Время</th>
+                    <th>Комментарий</th>
+                    <th>Действие</th>
+                </tr>
+            </thead>
+
+            <tbody id="appointmentsTable">
+                <tr>
+                    <td colspan="9">Загрузка заявок...</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>© 2026 АвтоСервис</p>
+    </footer>
+
+    <script src="js/admin.js"></script>
+</body>
+</html>

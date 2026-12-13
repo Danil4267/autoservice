@@ -1,0 +1,715 @@
+
+/* ==============================
+   1. ОБЩИЕ НАСТРОЙКИ
+============================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: Arial, sans-serif;
+    background-color: #f3f4f6;
+    color: #222;
+    line-height: 1.6;
+}
+
+main {
+    flex: 1;
+    width: 86%;
+    max-width: 1200px;
+    margin: 40px auto;
+}
+
+h1, h2, h3 {
+    line-height: 1.3;
+}
+
+/* ==============================
+   2. ШАПКА САЙТА
+============================== */
+
+header {
+    background-color: #29364a;
+    color: white;
+    padding: 20px 7%;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+header h1,
+header h2 {
+    color: #ff4545;
+    font-size: 28px;
+    margin: 0;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 28px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #ff4545;
+}
+
+/* ==============================
+   3. ЗАГОЛОВКИ И ТЕКСТ
+============================== */
+
+h2 {
+    margin-bottom: 20px;
+    color: #20232a;
+    font-size: 27px;
+}
+
+p {
+    margin-bottom: 12px;
+}
+
+/* ==============================
+   4. КНОПКИ
+============================== */
+
+button,
+.btn {
+    display: inline-block;
+    background-color: #e53232;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 15px;
+    font-weight: bold;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #bd2020;
+}
+
+/* ==============================
+   5. КАРТОЧКИ
+============================== */
+
+.card,
+.service-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    border-top: 4px solid #e53232;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.07);
+    transition: 0.3s;
+}
+
+.card:hover,
+.service-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 22px rgba(0, 0, 0, 0.12);
+}
+
+/* ==============================
+   6. СТРАНИЦА УСЛУГ
+============================== */
+
+.services {
+    max-width: 1200px;
+    width: 86%;
+    margin: 40px auto;
+}
+
+.services h1 {
+    color: #29364a;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.services > p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.cards .card h3:first-child {
+    color: #29364a;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.cards .card p {
+    color: #666;
+    margin-bottom: 18px;
+    line-height: 1.7;
+}
+
+.cards .card h3:last-child {
+    color: #e53232;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.cards .card .btn {
+    margin-top: 5px;
+}
+
+/* ==============================
+   7. СТРАНИЦА ЗАПИСИ
+============================== */
+
+.booking {
+    width: 90%;
+    max-width: 650px;
+    margin: 40px auto;
+    padding: 35px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.08);
+}
+
+.booking h1 {
+    color: #29364a;
+    font-size: 30px;
+    text-align: center;
+    margin-bottom: 12px;
+}
+
+.booking > p {
+    color: #666;
+    text-align: center;
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+/* Форма */
+
+.booking-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.booking-form label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 2px;
+    color: #29364a;
+    font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select,
+.booking-form textarea {
+    width: 100%;
+    padding: 13px 15px;
+    margin: 0;
+    border: 1px solid #d5d9df;
+    border-radius: 7px;
+    background-color: #fafafa;
+    font-size: 15px;
+    font-family: Arial, sans-serif;
+}
+
+.booking-form input:focus,
+.booking-form select:focus,
+.booking-form textarea:focus {
+    outline: none;
+    border-color: #e53232;
+    background-color: white;
+}
+
+.booking-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.booking-form button {
+    width: 100%;
+    margin-top: 18px;
+    padding: 14px;
+    font-size: 16px;
+}
+
+/* Уведомления */
+
+.notification {
+    display: none;
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 8px;
+    font-weight: bold;
+    text-align: center;
+    line-height: 1.5;
+}
+
+.notification.success {
+    display: block;
+    background-color: #d4edda;
+    color: #155724;
+    border: 1px solid #b7dfc0;
+}
+
+.notification.error {
+    display: block;
+    background-color: #f8d7da;
+    color: #721c24;
+    border: 1px solid #f1bfc3;
+}
+
+/* ==============================
+   8. АДМИН-ПАНЕЛЬ
+============================== */
+
+.admin-container {
+    width: 94%;
+    max-width: 1400px;
+    margin: 40px auto;
+    padding: 25px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 18px rgba(0, 0, 0, 0.07);
+    overflow-x: auto;
+}
+
+.admin-table {
+    width: 100%;
+    min-width: 850px;
+    border-collapse: collapse;
+}
+
+.admin-table th {
+    background-color: #29364a;
+    color: white;
+    padding: 15px;
+    text-align: left;
+}
+
+.admin-table td {
+    padding: 13px;
+    border-bottom: 1px solid #e5e5e5;
+}
+
+.admin-table tr:hover td {
+    background-color: #f7f7f7;
+}
+
+.delete-btn {
+    background-color: #e53232;
+    padding: 8px 13px;
+}
+
+/* ==============================
+   9. ПОДВАЛ
+============================== */
+
+footer {
+    width: 100%;
+    margin-top: 50px;
+    padding: 25px 15px;
+    background-color: #29364a;
+    color: white;
+    text-align: center;
+}
+
+footer p {
+    margin: 0;
+    font-size: 15px;
+}
+
+/* ==============================
+   10. АДАПТАЦИЯ ДЛЯ ПЛАНШЕТОВ
+============================== */
+
+@media (max-width: 900px) {
+    .cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    header {
+        padding: 18px 4%;
+    }
+
+    nav {
+        gap: 18px;
+    }
+}
+
+/* ==============================
+   11. АДАПТАЦИЯ ДЛЯ ТЕЛЕФОНОВ
+============================== */
+
+@media (max-width: 600px) {
+    header .container {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    nav {
+        justify-content: center;
+        gap: 14px;
+    }
+
+    main {
+        width: 92%;
+        margin: 25px auto;
+    }
+
+    .services {
+        width: 92%;
+    }
+
+    .services h1 {
+        font-size: 27px;
+    }
+
+    .cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .booking {
+        width: 94%;
+        margin: 20px auto;
+        padding: 22px 18px;
+    }
+
+    .booking h1 {
+        font-size: 25px;
+    }
+
+    .admin-container {
+        width: 96%;
+        padding: 12px;
+    }
+
+    footer {
+        margin-top: 30px;
+    }
+}
+/* Отступы на главной странице */
+main p {
+    margin-bottom: 20px;
+    line-height: 1.8;
+}
+
+main .btn {
+    display: inline-block;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
+main h1 {
+    margin-bottom: 20px;
+    line-height: 1.4;
+}
+
+/* ==============================
+   ГЛАВНАЯ СТРАНИЦА
+============================== */
+
+.home-page {
+    width: 90%;
+    max-width: 1200px;
+    margin: 35px auto;
+}
+
+/* Приветственный блок */
+
+.main-section {
+    background: linear-gradient(135deg, #29364a, #172235);
+    color: white;
+    padding: 75px 55px;
+    border-radius: 16px;
+    margin-bottom: 65px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.12);
+}
+
+.hero-content {
+    max-width: 700px;
+}
+
+.hero-label {
+    color: #ff5555;
+    font-weight: bold;
+    letter-spacing: 2px;
+    font-size: 14px;
+    margin-bottom: 20px;
+}
+
+.main-section h1 {
+    color: white;
+    font-size: 42px;
+    line-height: 1.25;
+    margin-bottom: 22px;
+}
+
+.hero-description {
+    color: #e0e5ed;
+    font-size: 18px;
+    line-height: 1.8;
+    margin-bottom: 32px;
+    max-width: 600px;
+}
+
+.main-section .btn {
+    padding: 15px 27px;
+    font-size: 16px;
+}
+
+/* Блок преимуществ */
+
+.advantages {
+    text-align: center;
+    margin-bottom: 65px;
+}
+
+.advantages h2 {
+    color: #29364a;
+    font-size: 30px;
+    margin-bottom: 12px;
+}
+
+.advantages-description {
+    color: #666;
+    margin-bottom: 35px;
+    line-height: 1.8;
+}
+
+.advantages .cards {
+    margin-top: 0;
+    gap: 25px;
+}
+
+.advantages .card {
+    padding: 30px 25px;
+    border-top: 4px solid #e53232;
+}
+
+.advantage-icon {
+    font-size: 35px;
+    margin-bottom: 18px;
+}
+
+.advantages .card h3 {
+    color: #29364a;
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+.advantages .card p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 0;
+}
+
+/* Нижний блок записи */
+
+.home-booking {
+    background-color: white;
+    text-align: center;
+    padding: 45px 25px;
+    border-radius: 14px;
+    margin-bottom: 30px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.06);
+}
+
+.home-booking h2 {
+    color: #29364a;
+    font-size: 27px;
+    margin-bottom: 15px;
+}
+
+.home-booking p {
+    color: #666;
+    margin-bottom: 25px;
+    line-height: 1.8;
+}
+
+.home-booking .btn {
+    padding: 14px 28px;
+}
+
+/* Телефоны */
+
+@media (max-width: 600px) {
+    .home-page {
+        width: 92%;
+        margin: 20px auto;
+    }
+
+    .main-section {
+        padding: 45px 25px;
+        margin-bottom: 40px;
+    }
+
+    .main-section h1 {
+        font-size: 29px;
+    }
+
+    .hero-description {
+        font-size: 16px;
+    }
+
+    .advantages {
+        margin-bottom: 40px;
+    }
+
+    .advantages h2 {
+        font-size: 25px;
+    }
+
+    .advantages .cards {
+        grid-template-columns: 1fr;
+    }
+
+    .home-booking {
+        padding: 35px 20px;
+    }
+
+    .home-booking h2 {
+        font-size: 23px;
+    }
+}
+
+/* ==============================
+   ОБНОВЛЁННАЯ СТРАНИЦА УСЛУГ
+============================== */
+
+.services-heading {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.services-heading span {
+    display: block;
+    color: #e53232;
+    font-size: 13px;
+    font-weight: bold;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.services-heading h1 {
+    color: #29364a;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.services-heading p {
+    color: #666;
+    line-height: 1.8;
+    max-width: 650px;
+    margin: 0 auto;
+}
+
+/* Карточки услуг */
+
+.services .cards {
+    align-items: stretch;
+    gap: 25px;
+}
+
+.service-item {
+    display: flex;
+    flex-direction: column;
+    min-height: 310px;
+    padding: 28px;
+    border-top: 4px solid #e53232;
+}
+
+.service-icon {
+    width: 55px;
+    height: 55px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff0f0;
+    border-radius: 12px;
+    font-size: 28px;
+    margin-bottom: 20px;
+}
+
+.service-item h3 {
+    color: #29364a;
+    font-size: 20px;
+    line-height: 1.4;
+    margin-bottom: 12px;
+}
+
+.service-item p {
+    color: #666;
+    line-height: 1.7;
+    margin-bottom: 20px;
+    flex-grow: 1;
+}
+
+.service-price {
+    color: #e53232;
+    font-size: 23px;
+    font-weight: bold;
+    margin-top: auto;
+    margin-bottom: 20px;
+}
+
+.service-item .btn {
+    align-self: flex-start;
+    min-width: 140px;
+    text-align: center;
+}
+
+/* Эффект при наведении */
+
+.service-item:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+/* Телефоны */
+
+@media (max-width: 600px) {
+    .services-heading h1 {
+        font-size: 28px;
+    }
+
+    .services .cards {
+        grid-template-columns: 1fr;
+        gap: 18px;
+    }
+
+    .service-item {
+        min-height: 280px;
+        padding: 23px;
+    }
+}
